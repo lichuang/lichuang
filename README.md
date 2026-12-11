@@ -101,10 +101,10 @@ Comprehensive walkthrough of the Lua VM, compiler, and runtime. Published as �
 
 | Project | Last PR | PRs |
 | ---------------------------------------------------- | ------------- | ---------------- |
-| [**databend** — Modern cloud data warehouse](https://github.com/databendlabs/databend) | 2024-08-08 | 271 |
-| [**openraft** — Advanced Raft consensus in Rust](https://github.com/databendlabs/openraft) | 2026-09-08 | 38 |
-| [**arrow-rs** — Official Rust Apache Arrow](https://github.com/apache/arrow-rs) | 2026-11-28 | 12 |
-| [**lance** — Open lakehouse format for multimodal AI](https://github.com/lance-format/lance) | 2026-11-30 | 30 |
+| [**databend** — Modern cloud data warehouse](https://github.com/databendlabs/databend) | 2024-08-08 | [271](https://github.com/databendlabs/databend/pulls?q=is%3Apr+state%3Aopen+author%3Alichuang) |
+| [**openraft** — Advanced Raft consensus in Rust](https://github.com/databendlabs/openraft) | 2026-09-08 | [38](https://github.com/databendlabs/openraft/pulls?q=is%3Apr+state%3Aopen+author%3Alichuang) |
+| [**arrow-rs** — Official Rust Apache Arrow](https://github.com/apache/arrow-rs) | 2026-11-28 | [12](https://github.com/apache/arrow-rs/pulls?q=is%3Apr+state%3Aopen+author%3Alichuang) |
+| [**lance** — Open lakehouse format for multimodal AI](https://github.com/lance-format/lance) | 2026-11-30 | [30](https://github.com/lance-format/lance/pulls?q=is%3Apr+state%3Aopen+author%3Alichuang) |
 
 ---
 
